@@ -8,4 +8,3 @@ def test (a, b):
         def jajco():
             for i in range(10):
                 print("Jajco")
-                
